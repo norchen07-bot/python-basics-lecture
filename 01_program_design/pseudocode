@@ -1,0 +1,9 @@
+# Pseudocode Example
+
+Pseudocode is plain-language steps describing a solution.
+
+Example: Calculate average of three numbers
+1. Read number1, number2, number3
+2. sum = number1 + number2 + number3
+3. average = sum / 3
+4. Display average
